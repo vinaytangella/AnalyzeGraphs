@@ -1,0 +1,30 @@
+{
+  "name": "vueai",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.34",
+    "@types/node": "^25.3.3",
+    "ai": "^6.0.105",
+    "node": "^25.7.0",
+    "tsx": "^4.21.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "ai": "^6.0.105",
+    "tsx": "^4.21.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tsx": "tsx --env-file=.env"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "engines": {
+    "node": ">=25.0.0"
+  }
+}
